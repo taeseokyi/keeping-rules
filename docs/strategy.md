@@ -121,7 +121,7 @@ flowchart TD
 
 ```mermaid
 %%{init: {'flowchart': {'wrappingWidth': 500}}}%%
-flowchart TD
+flowchart LR
     Z{"3년 고점 대비<br/>35% 넘게 하락?"}
     Z -- "아니오" --> P{"PBR이 역사상<br/>상위 5%?"}
     P -- "예" --> P1["<b>과열</b><br/>매수하지 않음<br/>보유분을 따로 줄이지 않음"]
