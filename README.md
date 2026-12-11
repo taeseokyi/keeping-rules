@@ -23,6 +23,7 @@
 **자금의 흐름** — 자금은 두 곳 사이에서만 움직입니다.
 
 ```mermaid
+%%{init: {'flowchart': {'wrappingWidth': 500}}}%%
 flowchart LR
     A["<b>금리 상품</b><br/>평소 자금의 위치<br/>(기금의 50–100%)"]
     B["<b>코스피 지수 ETF</b><br/>상한: 기금의 50%<br/>(한 종목 25%)"]
@@ -33,6 +34,7 @@ flowchart LR
 **매주의 판단 순서** — 매주 같은 순서로 판단합니다.
 
 ```mermaid
+%%{init: {'flowchart': {'wrappingWidth': 500}}}%%
 flowchart TD
     S(["매주 1회 판단"]) --> Q1{"주식 비중이<br/>기금의 60% 초과?"}
     Q1 -- "예" --> R["<b>되돌림 매도</b><br/>50%가 되도록 팔아<br/>금리 상품으로"]

@@ -15,6 +15,7 @@
 자금은 금리 상품과 지수 ETF 두 곳 사이에서만 움직입니다.
 
 ```mermaid
+%%{init: {'flowchart': {'wrappingWidth': 500}}}%%
 flowchart LR
     A["<b>금리 상품</b><br/>평소 자금의 위치<br/>(기금의 50–100%)"]
     B["<b>코스피 지수 ETF</b><br/>상한: 기금의 50%<br/>(한 종목 25%)"]
@@ -25,6 +26,7 @@ flowchart LR
 매주의 판단은 아래 순서를 따릅니다(4장, 6장, 7장).
 
 ```mermaid
+%%{init: {'flowchart': {'wrappingWidth': 500}}}%%
 flowchart TD
     S(["매주 1회 판단"]) --> Q1{"주식 비중이<br/>기금의 60% 초과?"}
     Q1 -- "예" --> R["<b>되돌림 매도</b><br/>50%가 되도록 팔아<br/>금리 상품으로"]
@@ -118,6 +120,7 @@ flowchart TD
 역사적인 과열과 급락은 그 순간에 감정이 판단을 누르기 쉽습니다. 그래서 대응을 그때 가서 정하지 않고 미리 정해 둡니다. 구간은 느낌이 아니라 두 가지 수치, 즉 **3년 고점 대비 하락률**과 **PBR의 위치**로 판단합니다.
 
 ```mermaid
+%%{init: {'flowchart': {'wrappingWidth': 500}}}%%
 flowchart TD
     Z{"3년 고점 대비<br/>35% 넘게 하락?"}
     Z -- "아니오" --> P{"PBR이 역사상<br/>상위 5%?"}
@@ -143,6 +146,7 @@ flowchart TD
 매도하는 경우는 다음 세 가지뿐입니다.
 
 ```mermaid
+%%{init: {'flowchart': {'wrappingWidth': 500}}}%%
 flowchart LR
     M1["주식 비중 60% 초과"] --> N1["50%로 되돌림"]
     M2["지수 보유분이 5년 넘게<br/>현금보다 저조"] --> N2["규칙 폐기<br/>1/3씩 4주 간격 매도"]
